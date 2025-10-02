@@ -54,7 +54,7 @@ python translator_1.py
 ```
 
 ## 📸 Скриншоты
-![Пример работы калькулятора](images/image_01.png)
-![Пример работы калькулятора](images/image_02.png)
+![Пример работы переводчика](images/image_01.png)
+![Пример работы переводчика](images/image_02.png)
 
 
